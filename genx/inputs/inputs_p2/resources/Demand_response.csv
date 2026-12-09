@@ -1,0 +1,2 @@
+﻿Resource,Zone,Region,Cluster,Max_Curtail_Pct,Max_Annual_Curtail_Hours
+DC_Island_dr,28,DC_Island,1,0.25,200

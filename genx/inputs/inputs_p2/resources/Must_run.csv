@@ -1,0 +1,22 @@
+Resource,Zone,New_Build,Can_Retire,Existing_Cap_MW,region,technology,cluster,Cap_Size,minimum_load_mw,Heat_Rate_MMBTU_per_MWh,num_units,heat_rate_mmbtu_mwh_iqr,heat_rate_mmbtu_mwh_std,capacity_factor,unmodified_cap_size,gen_energy_source,gen_scheduled_outage_rate,gen_forced_outage_rate,gen_type
+DE1_biomass_1,1,0,0,5.6,DE1,Biomass,1,0.56,0.6,10.77,10,0.2,0.105,0.557,1,Bio Solid,0.06,0.04,Biomass
+IL1_biomass_1,2,0,0,23.8,IL1,Biomass,1,1.08,0.932,17.81,22,9.332,4.376,0.49,2.205,Bio Solid,0.06,0.04,Biomass
+ISONE_biomass_1,3,0,0,195.6,ISONE,Biomass,1,3.01,5.332,17.18,65,5.352,4.866,0.204,14.783,Bio Solid,0.06,0.04,Biomass
+KY3_biomass_1,4,0,0,10.3,KY3,Biomass,1,0.52,0.2,12.09,20,0.746,0.748,0.567,0.91,Bio Solid,0.06,0.04,Biomass
+MD2_biomass_1,7,0,0,38.8,MD2,Biomass,1,1.34,0.669,18.2,29,0,1.888,0.29,4.61,Bio Solid,0.06,0.04,Biomass
+MI_biomass_1,8,0,0,125.8,MI,Biomass,1,1.32,1.355,14.24,95,1.604,2.613,0.436,3.035,Bio Solid,0.06,0.04,Biomass
+MISC_biomass_1,9,0,0,97.3,MISC,Biomass,1,0.63,0.808,12.7,154,0.772,1.669,0.305,2.071,Bio Solid,0.06,0.04,Biomass
+NJ1_biomass_1,10,0,0,66.3,NJ1,Biomass,1,3.16,1.948,17.07,21,1.399,3.543,0.431,7.333,Bio Solid,0.06,0.04,Biomass
+NY1_biomass_1,11,0,0,116.7,NY1,Biomass,1,1.34,0.82,13.9,87,1.422,1.687,0.523,2.567,Bio Solid,0.06,0.04,Biomass
+NY2_biomass_1,12,0,0,39.9,NY2,Biomass,1,19.97,16,17.17,2,0.269,0.38,0.415,48.15,Bio Solid,0.06,0.04,Biomass
+OH1_biomass_1,13,0,0,8.9,OH1,Biomass,1,0.64,0.557,11.87,14,0.519,0.763,0.505,1.257,Bio Solid,0.06,0.04,Biomass
+OH2_biomass_1,14,0,0,2.7,OH2,Biomass,1,0.3,0.656,11.6,9,0,0.233,0.333,0.889,Bio Solid,0.06,0.04,Biomass
+OH4_biomass_1,16,0,0,2.8,OH4,Biomass,1,0.95,1.1,11.89,3,0,0,0.631,1.5,Bio Solid,0.06,0.04,Biomass
+PA1_biomass_1,17,0,0,4.4,PA1,Biomass,1,0.73,0.5,11.95,6,0,0,0.917,0.8,Bio Solid,0.06,0.04,Biomass
+PA3_biomass_1,19,0,0,2.9,PA3,Biomass,1,0.06,0.154,11.79,52,0,0.161,0.137,0.4,Bio Solid,0.06,0.04,Biomass
+PA4_biomass_1,20,0,0,108.8,PA4,Biomass,1,3.02,2.128,16.99,36,3.213,3.353,0.384,7.867,Bio Solid,0.06,0.04,Biomass
+SERC_biomass_1,21,0,0,107.8,SERC,Biomass,1,0.84,2.006,14.32,128,1.983,3.012,0.198,4.242,Bio Solid,0.06,0.04,Biomass
+VA1_biomass_1,22,0,0,2.6,VA1,Biomass,1,0.13,0.295,11.8,20,0,0.133,0.195,0.67,Bio Solid,0.06,0.04,Biomass
+VA2_biomass_1,23,0,0,93.1,VA2,Biomass,1,0.36,0.562,15.71,260,0.545,1.147,0.233,1.535,Bio Solid,0.06,0.04,Biomass
+WV2_biomass_1,27,0,0,0.9,WV2,Biomass,1,0.47,0.8,11.98,2,0,0,0.296,1.6,Bio Solid,0.06,0.04,Biomass
+DC_Island_biomass_1,28,0,0,10.3,DC_Island,Biomass,1,0.52,0.2,12.09,20,0.746,0.748,0.567,0.91,Bio Solid,0.06,0.04,Biomass
